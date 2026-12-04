@@ -1,14 +1,14 @@
 # Larvyn downloads
 
-Updated 2026-12-03. Daily rows are in downloads.csv; see scripts/stats.sh on master for what the columns mean.
+Updated 2026-12-04. Daily rows are in downloads.csv; see scripts/stats.sh on master for what the columns mean.
 
 | Release | macOS | Linux | Windows | Downloads | Installs | Updates |
 |---|---:|---:|---:|---:|---:|---:|
-| v0.1.0-beta.19 | 10 | 10 | 10 | 30 | 8 | 22 |
+| v0.1.0-beta.19 | 11 | 10 | 11 | 32 | 9 | 23 |
 | v0.1.0-beta.18 | 9 | 5 | 3 | 17 | 5 | 12 |
 | v0.1.0-beta.17 | 8 | 6 | 13 | 27 | 15 | 12 |
 | v0.1.0-beta.16 | 2 | 2 | 2 | 6 | 2 | 4 |
-| v0.1.0-beta.15 | 3 | 6 | 3 | 12 | 3 | 9 |
+| v0.1.0-beta.15 | 4 | 6 | 3 | 13 | 3 | 10 |
 | v0.1.0-beta.14 | 4 | 4 | 5 | 13 | 2 | 11 |
 | v0.1.0-beta.13 | 4 | 4 | 3 | 11 | 3 | 8 |
 | v0.1.0-beta.12 | 4 | 2 | 3 | 9 | 3 | 6 |
@@ -23,4 +23,4 @@ Updated 2026-12-03. Daily rows are in downloads.csv; see scripts/stats.sh on mas
 | v0.1.0-beta.3 | 1 | 2 | 1 | 4 | – | – |
 | v0.1.0-beta.2 | 2 | 3 | 0 | 5 | – | – |
 | v0.1.0-beta.1 | 2 | 4 | 2 | 8 | – | – |
-| **Total** | **66** | **69** | **58** | **193** | **52** | **98** |
+| **Total** | **68** | **69** | **59** | **196** | **53** | **100** |
