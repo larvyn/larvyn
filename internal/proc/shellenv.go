@@ -9,8 +9,10 @@ var shellEnvReady = func() chan struct{} { c := make(chan struct{}); close(c); r
 
 // StartShellEnvImport imports the shell PATH in the background, so the window
 // opens right away; lookups and launches wait for it through waitShellEnv.
-// Call it from main before anything else runs.
+// Call it from main before anything else runs. It also sets a UTF-8 locale
+// when none was inherited, before any terminal or process starts.
 func StartShellEnvImport() {
+	ensureUTF8Locale()
 	shellEnvReady = make(chan struct{})
 	go func() {
 		defer close(shellEnvReady)
