@@ -1,6 +1,6 @@
 # Larvyn downloads
 
-Updated 2026-12-24. Daily rows are in downloads.csv; see scripts/stats.sh on master for what the columns mean.
+Updated 2026-12-25. Daily rows are in downloads.csv; see scripts/stats.sh on master for what the columns mean.
 
 | Release | macOS | Linux | Windows | Downloads | Installs | Updates |
 |---|---:|---:|---:|---:|---:|---:|
